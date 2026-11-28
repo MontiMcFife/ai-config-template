@@ -1,0 +1,48 @@
+# Secrets, Zertifikate & lokale Overrides (niemals einchecken!)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local.json
+mcp/servers.local.json
+
+# Zertifikate, Private Keys & Keystores
+*.pfx
+*.p12
+*.cer
+*.crt
+*.pem
+*.key
+*.der
+*.csr
+*.p8
+*.p7b
+*.p7c
+*.jks
+*.keystore
+*.truststore
+*.ppk
+*.kdbx
+*.ovpn
+
+# Credentials & Secret-Dateien
+secrets.*
+*.secrets.*
+credentials.json
+*service-account*.json
+*service_account*.json
+firebase-adminsdk*.json
+*.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+
+# Logs & temporäre Dateien
+*.log
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

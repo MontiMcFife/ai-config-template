@@ -1,0 +1,7 @@
+{
+  "name": "example-plugin",
+  "author": {
+    "name": "Christian"
+  },
+  "disabled": true
+}
